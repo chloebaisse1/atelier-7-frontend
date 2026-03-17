@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  /* Polices */
+  --font-serif: "Playfair Display", serif;
+
+  /* Keyframes (Animations personnalisées) */
+  @keyframes subtle-zoom {
+    0% {
+      transform: scale(1.05);
+    }
+    100% {
+      transform: scale(1.15);
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-down {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes text-slide-up {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    20% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    80% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+  }
+
+  /* Définition des animations utilisables dans tes classes */
+  --animate-subtle-zoom: subtle-zoom 20s ease-out infinite alternate;
+  --animate-fade-in: fade-in 2s ease-out forwards;
+  --animate-fade-in-down: fade-in-down 1.5s ease-out forwards;
+  --animate-fade-in-delay: fade-in 2s ease-out 1s both;
+  --animate-fade-in-long: fade-in 3s ease-out 2s both;
+  --animate-text-slide-up: text-slide-up 4s ease-in-out infinite;
+}
